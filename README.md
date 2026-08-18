@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi there 👋</h1>
-<h1 align="center">I'm Dominik</h1>
+<h1 align="center">I'm Dom.</h1>
 <h3 align="center">A developer from Slovakia, pasionate in Python, web development and AI.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dmnk-tech&label=Profile%20views&color=0e75b6&style=flat" alt="dmnk-tech" /> </p>
