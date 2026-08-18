@@ -1,5 +1,5 @@
-## Hi there 👋
 
+<h1 align="center">Hi there 👋</h1>
 <h1 align="center">I'm Dominik</h1>
 <h3 align="center">A developer from Slovakia, pasionate in Python, web development and AI.</h3>
 
